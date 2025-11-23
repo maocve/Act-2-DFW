@@ -1,0 +1,72 @@
+/* --- Página de catálogo --- */
+.catalogo-page {
+  background-color: #f8f9fa;
+}
+
+/* --- Buscador --- */
+.buscador-input {
+  max-width: 600px;
+}
+
+.buscador .btn-nexus-main {
+  background-color: var(--nexus-green);
+  color: #fff;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  transition: background-color 0.3s ease;
+}
+
+.buscador .btn-nexus-main:hover {
+  background-color: var(--nexus-dark);
+}
+
+/* --- Botones de categorías --- */
+.btn-outline-nexus {
+  color: var(--nexus-green);
+  border: 1px solid var(--nexus-green);
+  border-radius: 8px;
+  padding: 0.4rem 0.9rem;
+  transition: all 0.3s ease;
+  background-color: transparent;
+}
+
+.btn-outline-nexus:hover {
+  background-color: var(--nexus-green);
+  color: #fff;
+}
+
+/* --- Tarjetas de libros --- */
+.book-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: none;
+  border-radius: 10px;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.book-card img {
+  height: 360px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.book-card .card-body {
+  background-color: #fff;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.book-card .btn {
+  border-radius: 6px;
+  background-color: var(--nexus-green);
+  color: white;
+  font-weight: 600;
+}
+
+.book-card .btn:hover {
+  background-color: var(--nexus-dark);
+}

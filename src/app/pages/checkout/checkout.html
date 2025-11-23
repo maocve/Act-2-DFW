@@ -1,0 +1,119 @@
+<div class="checkout-page py-4">
+  <section class="mb-4">
+    <h1 class="fw-bold mb-3">Checkout cafetería Nexus</h1>
+    <p class="lead mb-2">
+      Indícanos dónde quieres recibir tu pedido: en el
+      <strong>coworking</strong> o en el
+      <strong>mostrador de la cafetería</strong>.
+    </p>
+    <p class="text-muted mb-0">
+      Este paso es solo un simulador, pensado para practicar el flujo de
+      reserva de pedidos en la librería universitaria Nexus.
+    </p>
+  </section>
+
+  <section class="mb-4">
+    <div class="row g-3">
+      <!-- Opción mesa coworking -->
+      <div class="col-md-6">
+        <div
+          class="card h-100 opcion-card"
+          [class.opcion-activa]="opcion === 'mesa'"
+          (click)="seleccionar('mesa')"
+        >
+          <div class="card-body">
+            <h2 class="h5 fw-bold mb-2">Mesa de coworking</h2>
+            <p class="text-muted small mb-3">
+              Te llevamos el pedido a tu mesa dentro del espacio de coworking
+              Nexus.
+            </p>
+            <ul class="small mb-0">
+              <li>Ideal si estás estudiando o trabajando en grupo.</li>
+              <li>Indica el número de mesa para localizarte fácilmente.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Opción mostrador -->
+      <div class="col-md-6">
+        <div
+          class="card h-100 opcion-card"
+          [class.opcion-activa]="opcion === 'mostrador'"
+          (click)="seleccionar('mostrador')"
+        >
+          <div class="card-body">
+            <h2 class="h5 fw-bold mb-2">Mostrador cafetería</h2>
+            <p class="text-muted small mb-3">
+              Prepararemos tu pedido para que solo tengas que pasar a recogerlo
+              por el mostrador.
+            </p>
+            <ul class="small mb-0">
+              <li>Perfecto si vas con prisa entre clases.</li>
+              <li>No necesitas mesa asignada.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detalles extra -->
+  <section class="mb-4">
+    <div class="card border-0 shadow-sm rounded-4 p-3">
+      <h2 class="h6 fw-bold mb-3">Detalles del pedido</h2>
+
+      <div class="row g-3">
+        <div class="col-md-4" *ngIf="opcion === 'mesa'">
+          <label class="form-label small fw-semibold" for="mesaInput">
+            Número de mesa
+          </label>
+          <input
+            id="mesaInput"
+            type="text"
+            class="form-control form-control-sm"
+            [(ngModel)]="numeroMesa"
+            placeholder="Ej: M-12"
+          />
+          <div
+            class="text-danger small mt-1"
+            *ngIf="mostrarErrorMesa"
+          >
+            Indica el número de mesa para poder localizarte.
+          </div>
+        </div>
+
+        <div class="col-md-8">
+          <label class="form-label small fw-semibold" for="notasInput">
+            Comentarios para la cafetería (opcional)
+          </label>
+          <textarea
+            id="notasInput"
+            rows="3"
+            class="form-control form-control-sm"
+            [(ngModel)]="notas"
+            placeholder="Intolerancias, no añadir azúcar, etc."
+          ></textarea>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-end mt-3">
+        <button
+          type="button"
+          class="btn btn-nexus-main btn-lg px-4"
+          (click)="confirmarPedido()"
+        >
+          Confirmar pedido
+        </button>
+      </div>
+
+      <div
+        class="alert alert-success mt-3 mb-0 py-2 px-3 small"
+        *ngIf="pedidoConfirmado"
+      >
+        ¡Pedido registrado correctamente! Esta pantalla simula el paso final del
+        proceso de reserva de pedidos de cafetería en Nexus.
+      </div>
+    </div>
+  </section>
+</div>

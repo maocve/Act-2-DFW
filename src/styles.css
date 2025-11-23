@@ -1,1 +1,27 @@
-/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+  --nexus-green: #2a9d8f;
+  --nexus-light-green: #64c3b1;
+  --nexus-dark: #1e3d38;
+}
+
+body {
+  font-family: "Merriweather", serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+h1, h2, h3, h4 {
+  color: var(--nexus-dark);
+  font-weight: 600;
+}
+
+a {
+  color: var(--nexus-green);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--nexus-light-green);
+}

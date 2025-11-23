@@ -1,0 +1,111 @@
+<div class="contacto-page py-4">
+  <section class="mb-4">
+    <h1 class="fw-bold mb-3">Contacto Nexus</h1>
+    <p class="lead mb-2">
+      Si tienes dudas sobre la cafetería, las reservas de espacios o el
+      catálogo de libros, puedes escribirnos a través de este formulario.
+    </p>
+    <p class="text-muted mb-0">
+      Este formulario es reactivo y forma parte de la práctica de Angular
+      (no envía datos reales).
+    </p>
+  </section>
+
+  <section class="mb-4">
+    <div class="card border-0 shadow-sm rounded-4 p-4">
+      <form [formGroup]="contactoForm" (ngSubmit)="onSubmit()">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold" for="nombreInput">
+              Nombre
+            </label>
+            <input
+              id="nombreInput"
+              type="text"
+              class="form-control"
+              formControlName="nombre"
+              placeholder="Tu nombre"
+            />
+            <div
+              class="text-danger small mt-1"
+              *ngIf="campoInvalido('nombre')"
+            >
+              Introduce un nombre válido (mínimo 3 caracteres).
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold" for="emailInput">
+              Correo electrónico
+            </label>
+            <input
+              id="emailInput"
+              type="email"
+              class="form-control"
+              formControlName="email"
+              placeholder="tucorreo@universidad.es"
+            />
+            <div
+              class="text-danger small mt-1"
+              *ngIf="campoInvalido('email')"
+            >
+              Introduce un correo electrónico válido.
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold" for="tipoSelect">
+              ¿Sobre qué necesitas ayuda?
+            </label>
+            <select
+              id="tipoSelect"
+              class="form-select"
+              formControlName="tipo"
+            >
+              <option value="cafeteria">Cafetería y pedidos</option>
+              <option value="coworking">Espacios de coworking</option>
+              <option value="libros">Catálogo de libros</option>
+              <option value="eventos">Eventos y actividades</option>
+            </select>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label small fw-semibold" for="mensajeInput">
+              Mensaje
+            </label>
+            <textarea
+              id="mensajeInput"
+              rows="4"
+              class="form-control"
+              formControlName="mensaje"
+              placeholder="Cuéntanos en qué podemos ayudarte..."
+            ></textarea>
+            <div
+              class="text-danger small mt-1"
+              *ngIf="campoInvalido('mensaje')"
+            >
+              El mensaje debe tener al menos 10 caracteres.
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-end mt-4">
+          <button
+            type="submit"
+            class="btn btn-nexus-main btn-lg px-4"
+          >
+            Enviar solicitud
+          </button>
+        </div>
+      </form>
+
+      <div
+        class="alert alert-success mt-3 mb-0 py-2 px-3 small"
+        *ngIf="mensajeEnviado"
+      >
+        ¡Gracias! Hemos registrado tu consulta. Este mensaje confirma el envío
+        del formulario (simulado).
+      </div>
+    </div>
+  </section>
+</div>

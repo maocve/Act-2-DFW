@@ -1,0 +1,87 @@
+/* --- Navbar --- */
+.navbar {
+  background-color: var(--nexus-dark) !important;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+/* --- Logo --- */
+.navbar-logo {
+  height: 60px;
+  width: auto;
+  margin-right: 8px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* --- Enlaces --- */
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--nexus-light-green) !important;
+}
+
+/* --- Navbar responsive --- */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* --- Contenedor principal --- */
+.container {
+  max-width: 1200px;
+}
+
+/* --- Footer --- */
+.footer-nexus {
+  background-color: var(--nexus-dark);
+  color: #eaeaea;
+  width: 100%;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-logo {
+  height: 50px;
+  width: auto;
+  opacity: 0.9;
+}
+
+.footer-nexus a {
+  color: #eaeaea;
+  transition: color 0.3s ease;
+}
+
+.footer-nexus a:hover {
+  color: var(--nexus-light-green);
+}
+
+.footer-nexus p {
+  margin-bottom: 0.3rem;
+}
+
+/* Contenedor central de 1200px para cumplir la rúbrica */
+.container-1200 {
+  max-width: 1200px;
+}

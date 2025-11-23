@@ -1,0 +1,25 @@
+.cafeteria-page {
+  min-height: 60vh;
+}
+
+.cafeteria-img {
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+
+.btn-nexus-main {
+  background-color: var(--nexus-green);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding-inline: 1.2rem;
+  transition: all 0.2s ease;
+}
+
+.btn-nexus-main:hover {
+  background-color: var(--nexus-dark);
+  color: #fff;
+  transform: translateY(-1px);
+}

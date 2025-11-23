@@ -1,0 +1,42 @@
+/* --- Página de carrito --- */
+.carrito-page {
+  background-color: #f8f9fa;
+  min-height: 80vh;
+}
+
+/* --- Imagen de libro --- */
+.carrito-img {
+  width: 90px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* --- Botones del carrito --- */
+.btn-outline-nexus {
+  color: var(--nexus-green);
+  border: 1px solid var(--nexus-green);
+  border-radius: 8px;
+  padding: 0.4rem 0.9rem;
+  transition: all 0.3s ease;
+  background-color: transparent;
+}
+
+.btn-outline-nexus:hover {
+  background-color: var(--nexus-green);
+  color: #fff;
+}
+
+/* --- Botón principal --- */
+.btn-nexus-main {
+  background-color: var(--nexus-green);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-nexus-main:hover {
+  background-color: var(--nexus-dark);
+  transform: translateY(-2px);
+}
